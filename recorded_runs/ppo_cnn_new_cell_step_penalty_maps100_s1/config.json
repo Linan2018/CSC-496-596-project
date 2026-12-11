@@ -1,0 +1,46 @@
+{
+  "algo": "ppo",
+  "timesteps": 300000,
+  "seed": 1,
+  "eval_freq": 25000,
+  "init_from": null,
+  "reward": "new_cell_step_penalty",
+  "set_reward": {},
+  "size": 10,
+  "density": [
+    0.15
+  ],
+  "walls": [
+    0
+  ],
+  "max_steps": null,
+  "regrow": 0.0,
+  "train_maps": 100,
+  "train_set": "training",
+  "observe_last_position": false,
+  "observe_visits": false,
+  "observe_budget": false,
+  "arch": "cnn",
+  "conv_layers": 2,
+  "lr": 0.0003,
+  "gamma": 0.9,
+  "n_envs": 8,
+  "n_steps": 128,
+  "batch_size": 128,
+  "epochs": 4,
+  "gae_lambda": 0.95,
+  "clip_range": 0.2,
+  "ent_coef": 0.01,
+  "env_kwargs": {
+    "size": 10,
+    "obstacle_density": 0.15,
+    "n_walls": 0,
+    "max_steps": null,
+    "regrow_prob": 0.0,
+    "reward": "new_cell_step_penalty",
+    "obs_mode": "dict",
+    "observe_last_position": false,
+    "observe_visits": false,
+    "observe_budget": false
+  }
+}

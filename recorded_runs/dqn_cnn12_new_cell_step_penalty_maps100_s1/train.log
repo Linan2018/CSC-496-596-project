@@ -1,0 +1,31 @@
+Training DQN (cnn12, reward new_cell_step_penalty, seed 1) for 300,000 steps -> /home/linanzheng/rl_proj/CSC596-RL-proj/runs/dqn_cnn12_new_cell_step_penalty_maps100_s1
+   25,000 steps |   2.2 min | coverage  27.4% | fully mowed   0% | steps 200.0 | blocked moves 165.3 | on its training maps: coverage  25.9%, fully mowed   0% | best so far
+   50,000 steps |   5.9 min | coverage  61.3% | fully mowed   0% | steps 200.0 | blocked moves 126.1 | on its training maps: coverage  62.0%, fully mowed   0% | best so far
+   75,000 steps |   9.8 min | coverage  70.1% | fully mowed   0% | steps 200.0 | blocked moves 105.5 | on its training maps: coverage  71.7%, fully mowed   0% | best so far
+  100,000 steps |  13.7 min | coverage  75.4% | fully mowed   0% | steps 200.0 | blocked moves  92.9 | on its training maps: coverage  78.3%, fully mowed   0% | best so far
+  125,000 steps |  17.7 min | coverage  82.3% | fully mowed   0% | steps 200.0 | blocked moves  88.9 | on its training maps: coverage  84.4%, fully mowed   0% | best so far
+  150,000 steps |  21.6 min | coverage  83.3% | fully mowed   0% | steps 200.0 | blocked moves  71.3 | on its training maps: coverage  83.8%, fully mowed   1% | best so far
+  175,000 steps |  25.5 min | coverage  87.6% | fully mowed   1% | steps 199.2 | blocked moves  66.7 | on its training maps: coverage  88.9%, fully mowed   3% | best so far
+  200,000 steps |  29.4 min | coverage  91.9% | fully mowed  14% | steps 190.1 | blocked moves  46.7 | on its training maps: coverage  92.7%, fully mowed   9% | best so far
+  225,000 steps |  33.2 min | coverage  90.2% | fully mowed  12% | steps 191.5 | blocked moves  55.5 | on its training maps: coverage  91.4%, fully mowed   7%
+  250,000 steps |  37.0 min | coverage  91.2% | fully mowed  12% | steps 191.2 | blocked moves  58.4 | on its training maps: coverage  90.5%, fully mowed   7%
+  275,000 steps |  40.9 min | coverage  92.8% | fully mowed  30% | steps 178.2 | blocked moves  51.2 | on its training maps: coverage  93.4%, fully mowed  23% | best so far
+  300,000 steps |  45.0 min | coverage  91.2% | fully mowed  36% | steps 173.9 | blocked moves  51.4 | on its training maps: coverage  91.1%, fully mowed  34%
+
+Finished in 45.0 min: 1,562 training episodes on 100 different maps.
+Results on the 100 validation maps, which were not used for training:
+policy                      coverage  fully mowed   steps  blocked moves
+DQN (275,000 steps)            92.8%          30%   178.2           51.2
+DQN + 5% random actions        96.3%          44%   175.9           36.5
+Greedy baseline               100.0%         100%   112.7            0.0
+Random baseline                47.1%           0%   200.0           48.5
+
+Results on the 100 training maps, no exploration:
+policy                      coverage  fully mowed   steps  blocked moves
+DQN best (275,000 steps)       93.4%          23%   183.4           54.1
+DQN final (300,000 steps)      92.6%          36%   174.6           36.7
+Greedy baseline               100.0%         100%   112.1            0.0
+Random baseline                48.1%           0%   200.0           48.5
+
+Saved /home/linanzheng/rl_proj/CSC596-RL-proj/runs/dqn_cnn12_new_cell_step_penalty_maps100_s1/best_model.zip
+Saved /home/linanzheng/rl_proj/CSC596-RL-proj/runs/dqn_cnn12_new_cell_step_penalty_maps100_s1/learning_curve.png

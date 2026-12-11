@@ -1,0 +1,91 @@
+{
+  "validation": {
+    "dqn": {
+      "timesteps": 275000,
+      "coverage": 0.809176470588235,
+      "success": 0.04,
+      "steps": 196.87,
+      "revisits": 61.62,
+      "invalid_moves": 67.47,
+      "mean_coverage": 0.653034768557895,
+      "return": 48.49299999999996,
+      "episodes": 100
+    },
+    "dqn_epsilon_0.05": {
+      "coverage": 0.8827058823529411,
+      "success": 0.07,
+      "steps": 196.87,
+      "revisits": 66.66,
+      "invalid_moves": 56.18,
+      "mean_coverage": 0.6706249976589699,
+      "return": 55.043,
+      "episodes": 100
+    },
+    "greedy": {
+      "coverage": 1.0,
+      "success": 1.0,
+      "steps": 112.66,
+      "revisits": 28.66,
+      "invalid_moves": 0.0,
+      "mean_coverage": 0.5772323620076794,
+      "return": 82.73400000000005,
+      "episodes": 100
+    },
+    "random": {
+      "coverage": 0.47094117647058825,
+      "success": 0.0,
+      "steps": 200.0,
+      "revisits": 112.46,
+      "invalid_moves": 48.51,
+      "mean_coverage": 0.29391058823529387,
+      "return": 19.029999999999912,
+      "episodes": 100
+    }
+  },
+  "train_minutes": 21.6,
+  "train_episodes": 1521,
+  "train_maps": 10,
+  "train_set": "training",
+  "training_maps": {
+    "dqn": {
+      "coverage": 0.9541176470588235,
+      "success": 0.1,
+      "steps": 192.3,
+      "revisits": 76.0,
+      "invalid_moves": 36.2,
+      "mean_coverage": 0.7314376853180287,
+      "return": 61.87000000000022,
+      "episodes": 10
+    },
+    "dqn_final": {
+      "coverage": 0.871764705882353,
+      "success": 0.0,
+      "steps": 200.0,
+      "revisits": 86.6,
+      "invalid_moves": 40.3,
+      "mean_coverage": 0.6958,
+      "return": 53.1000000000001,
+      "episodes": 10
+    },
+    "greedy": {
+      "coverage": 1.0,
+      "success": 1.0,
+      "steps": 111.9,
+      "revisits": 27.9,
+      "invalid_moves": 0.0,
+      "mean_coverage": 0.5713554870942696,
+      "return": 82.81000000000003,
+      "episodes": 10
+    },
+    "random": {
+      "coverage": 0.551764705882353,
+      "success": 0.0,
+      "steps": 200.0,
+      "revisits": 104.7,
+      "invalid_moves": 49.4,
+      "mean_coverage": 0.31787058823529385,
+      "return": 25.899999999999885,
+      "episodes": 10
+    }
+  }
+}

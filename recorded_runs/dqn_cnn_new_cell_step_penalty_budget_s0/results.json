@@ -1,0 +1,46 @@
+{
+  "validation": {
+    "dqn": {
+      "timesteps": 300000,
+      "coverage": 0.8323529411764706,
+      "success": 0.07,
+      "steps": 194.42,
+      "revisits": 65.39,
+      "invalid_moves": 59.28,
+      "mean_coverage": 0.6540985000077343,
+      "return": 51.00799999999997,
+      "episodes": 100
+    },
+    "dqn_epsilon_0.05": {
+      "coverage": 0.8969411764705881,
+      "success": 0.15,
+      "steps": 192.42,
+      "revisits": 74.13,
+      "invalid_moves": 43.05,
+      "mean_coverage": 0.6726153867180217,
+      "return": 57.49800000000004,
+      "episodes": 100
+    },
+    "greedy": {
+      "coverage": 1.0,
+      "success": 1.0,
+      "steps": 112.66,
+      "revisits": 28.66,
+      "invalid_moves": 0.0,
+      "mean_coverage": 0.5772323620076794,
+      "return": 82.73400000000005,
+      "episodes": 100
+    },
+    "random": {
+      "coverage": 0.47094117647058825,
+      "success": 0.0,
+      "steps": 200.0,
+      "revisits": 112.46,
+      "invalid_moves": 48.51,
+      "mean_coverage": 0.29391058823529387,
+      "return": 19.029999999999912,
+      "episodes": 100
+    }
+  },
+  "train_minutes": 17.7
+}

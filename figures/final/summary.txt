@@ -1,0 +1,24 @@
+          setting                                      runs  training   validation (lowest to highest)     gap  fully mowed  steps  5% random
+baseline  DQN, small CNN, 100 training maps               3     84.1%          83.3% (81.4% to 84.8%)     +0.8           2%    198      87.9%
+exp1      Deeper CNN (6 convolutions)                     3     92.8%          93.3% (93.1% to 93.6%)     -0.5          16%    188      95.6%
+exp2      PPO                                             3     77.9%          74.7% (73.3% to 76.7%)     +3.3           2%    198      84.8%
+exp3      Visit counts in the state                       3     96.6%          94.5% (93.2% to 96.0%)     +2.1          67%    167      97.6%
+exp4      1 training map                                  3     99.6%          59.6% (58.3% to 60.9%)    +40.0           0%    200      73.7%
+exp4      10 training maps                                3     89.8%          79.9% (78.1% to 80.9%)     +9.9           3%    198      85.6%
+exp4      1,000 training maps                             3     84.6%          84.3% (81.7% to 87.8%)     +0.3           4%    197      90.4%
+exp4      A new map in every episode                      3         -          84.0% (81.6% to 85.8%)        -           3%    198      88.9%
+exp5      New agent trained on the validation maps        3         -          86.7% (86.0% to 87.4%)*       -           4%    197      91.0%
+exp5      Baseline continued on the validation maps       3         -          90.8% (88.5% to 92.3%)*       -          10%    193      93.9%
+
+Coverage of the best model of each run, without exploration, as the mean of the runs. training: on its training maps
+(of more than 100, on 100 of those it has played). gap: training minus validation, in percentage points.
+5% random: the validation maps again, with 5% random moves.
+* trained on the validation maps: this is how well those maps were learned, not a score on unseen maps.
+PPO with its moves drawn from the policy instead of the most likely one: 93.4% on the validation maps.
+
+exp5, coverage on the validation maps after this many training steps on them:
+                                                    0   12,500   25,000   50,000  100,000  200,000  300,000
+New agent trained on the validation maps            -    26.8%    52.1%    64.3%    74.5%    82.0%    86.7%
+Baseline continued on the validation maps       83.3%    82.3%    76.5%    79.7%    82.3%    87.1%    88.2%
+
+Saved figures/final/summary.csv (one row per setting) and figures/final/runs.csv (one row per run).

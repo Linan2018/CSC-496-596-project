@@ -1,0 +1,33 @@
+Training PPO (cnn, reward new_cell_step_penalty, seed 1) for 300,000 steps -> /home/linanzheng/rl_proj/CSC596-RL-proj/runs/ppo_cnn_new_cell_step_penalty_maps100_s1
+   25,000 steps |   0.3 min | coverage  15.6% | fully mowed   0% | steps 200.0 | blocked moves 179.6 | on its training maps: coverage  12.9%, fully mowed   0% | best so far
+   50,000 steps |   0.6 min | coverage  26.0% | fully mowed   0% | steps 200.0 | blocked moves 130.0 | on its training maps: coverage  26.6%, fully mowed   0% | best so far
+   75,000 steps |   0.9 min | coverage  47.9% | fully mowed   0% | steps 200.0 | blocked moves 130.5 | on its training maps: coverage  45.3%, fully mowed   0% | best so far
+  100,000 steps |   1.3 min | coverage  61.5% | fully mowed   0% | steps 200.0 | blocked moves 125.2 | on its training maps: coverage  59.3%, fully mowed   0% | best so far
+  125,000 steps |   1.6 min | coverage  64.1% | fully mowed   0% | steps 200.0 | blocked moves 114.2 | on its training maps: coverage  59.7%, fully mowed   0% | best so far
+  150,000 steps |   1.9 min | coverage  67.9% | fully mowed   1% | steps 199.1 | blocked moves 100.1 | on its training maps: coverage  68.5%, fully mowed   0% | best so far
+  175,000 steps |   2.3 min | coverage  64.1% | fully mowed   0% | steps 200.0 | blocked moves  96.4 | on its training maps: coverage  72.4%, fully mowed   0%
+  200,000 steps |   2.6 min | coverage  69.6% | fully mowed   1% | steps 199.2 | blocked moves  81.8 | on its training maps: coverage  71.5%, fully mowed   2% | best so far
+  225,000 steps |   3.0 min | coverage  73.3% | fully mowed   2% | steps 198.5 | blocked moves  78.3 | on its training maps: coverage  78.4%, fully mowed   1% | best so far
+  250,000 steps |   3.3 min | coverage  71.1% | fully mowed   3% | steps 197.9 | blocked moves  88.4 | on its training maps: coverage  75.9%, fully mowed   2%
+  275,000 steps |   3.6 min | coverage  71.9% | fully mowed   5% | steps 195.8 | blocked moves  82.2 | on its training maps: coverage  74.9%, fully mowed   5%
+  300,000 steps |   3.9 min | coverage  72.8% | fully mowed   2% | steps 198.5 | blocked moves  78.7 | on its training maps: coverage  72.9%, fully mowed   3%
+  300,032 steps |   3.9 min | coverage  69.4% | fully mowed   4% | steps 196.9 | blocked moves  90.5 | on its training maps: coverage  72.1%, fully mowed   2%
+
+Finished in 3.9 min: 1,551 training episodes on 100 different maps.
+Results on the 100 validation maps, which were not used for training:
+policy                      coverage  fully mowed   steps  blocked moves
+PPO (225,000 steps)            73.3%           2%   198.5           78.3
+PPO + 5% random actions        85.2%           6%   196.9           50.2
+PPO, sampled actions           94.3%          26%   190.7           21.7
+Greedy baseline               100.0%         100%   112.7            0.0
+Random baseline                47.1%           0%   200.0           48.5
+
+Results on the 100 training maps, no exploration:
+policy                      coverage  fully mowed   steps  blocked moves
+PPO best (225,000 steps)       78.4%           1%   199.3           48.2
+PPO final (300,000 steps)      72.1%           2%   198.6           80.1
+Greedy baseline               100.0%         100%   112.1            0.0
+Random baseline                48.1%           0%   200.0           48.5
+
+Saved /home/linanzheng/rl_proj/CSC596-RL-proj/runs/ppo_cnn_new_cell_step_penalty_maps100_s1/best_model.zip
+Saved /home/linanzheng/rl_proj/CSC596-RL-proj/runs/ppo_cnn_new_cell_step_penalty_maps100_s1/learning_curve.png

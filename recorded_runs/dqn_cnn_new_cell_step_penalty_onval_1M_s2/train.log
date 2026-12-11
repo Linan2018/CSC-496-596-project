@@ -1,0 +1,92 @@
+Training DQN (cnn, reward new_cell_step_penalty, seed 2) for 1,000,000 steps -> /home/linanzheng/rl_proj/CSC596-RL-proj/runs/dqn_cnn_new_cell_step_penalty_onval_1M_s2
+   12,500 steps |   0.2 min | coverage  26.2% | fully mowed   0% | steps 200.0 | blocked moves 174.3 | best so far
+   25,000 steps |   1.1 min | coverage  50.4% | fully mowed   0% | steps 200.0 | blocked moves 153.3 | best so far
+   37,500 steps |   2.0 min | coverage  61.2% | fully mowed   0% | steps 200.0 | blocked moves 129.4 | best so far
+   50,000 steps |   3.0 min | coverage  65.2% | fully mowed   0% | steps 200.0 | blocked moves 111.1 | best so far
+   62,500 steps |   3.9 min | coverage  68.4% | fully mowed   0% | steps 200.0 | blocked moves 113.4 | best so far
+   75,000 steps |   4.9 min | coverage  73.2% | fully mowed   0% | steps 200.0 | blocked moves 100.3 | best so far
+   87,500 steps |   5.9 min | coverage  72.1% | fully mowed   1% | steps 199.2 | blocked moves 108.0
+  100,000 steps |   6.8 min | coverage  74.4% | fully mowed   1% | steps 199.2 | blocked moves  99.4 | best so far
+  112,500 steps |   7.8 min | coverage  73.8% | fully mowed   0% | steps 200.0 | blocked moves  81.7
+  125,000 steps |   8.8 min | coverage  74.1% | fully mowed   0% | steps 200.0 | blocked moves  79.7
+  137,500 steps |   9.8 min | coverage  76.6% | fully mowed   0% | steps 200.0 | blocked moves  71.5 | best so far
+  150,000 steps |  10.7 min | coverage  83.2% | fully mowed   2% | steps 198.5 | blocked moves  47.8 | best so far
+  162,500 steps |  11.5 min | coverage  80.6% | fully mowed   2% | steps 198.3 | blocked moves  60.8
+  175,000 steps |  12.4 min | coverage  83.8% | fully mowed   1% | steps 199.3 | blocked moves  44.4 | best so far
+  187,500 steps |  13.3 min | coverage  81.3% | fully mowed   0% | steps 200.0 | blocked moves  54.3
+  200,000 steps |  14.2 min | coverage  82.1% | fully mowed   4% | steps 197.2 | blocked moves  54.1
+  212,500 steps |  15.1 min | coverage  85.3% | fully mowed   4% | steps 196.8 | blocked moves  46.6 | best so far
+  225,000 steps |  16.0 min | coverage  86.1% | fully mowed   2% | steps 198.3 | blocked moves  39.4 | best so far
+  237,500 steps |  16.9 min | coverage  85.4% | fully mowed   2% | steps 198.6 | blocked moves  44.1
+  250,000 steps |  18.0 min | coverage  83.2% | fully mowed   1% | steps 199.2 | blocked moves  50.6
+  262,500 steps |  19.2 min | coverage  85.4% | fully mowed   5% | steps 196.2 | blocked moves  42.5
+  275,000 steps |  20.4 min | coverage  83.5% | fully mowed   1% | steps 199.3 | blocked moves  46.1
+  287,500 steps |  21.5 min | coverage  87.4% | fully mowed   6% | steps 195.5 | blocked moves  43.2 | best so far
+  300,000 steps |  22.7 min | coverage  87.3% | fully mowed   6% | steps 195.7 | blocked moves  37.8
+  312,500 steps |  23.8 min | coverage  89.4% | fully mowed   6% | steps 195.3 | blocked moves  34.7 | best so far
+  325,000 steps |  25.0 min | coverage  88.7% | fully mowed   5% | steps 196.2 | blocked moves  46.4
+  337,500 steps |  26.2 min | coverage  85.2% | fully mowed   8% | steps 194.1 | blocked moves  41.6
+  350,000 steps |  27.4 min | coverage  87.3% | fully mowed   8% | steps 193.8 | blocked moves  49.0
+  362,500 steps |  28.6 min | coverage  87.2% | fully mowed   4% | steps 196.8 | blocked moves  55.3
+  375,000 steps |  29.7 min | coverage  89.8% | fully mowed  11% | steps 191.9 | blocked moves  30.7 | best so far
+  387,500 steps |  31.0 min | coverage  88.3% | fully mowed  14% | steps 190.5 | blocked moves  46.6
+  400,000 steps |  32.3 min | coverage  91.3% | fully mowed   6% | steps 195.8 | blocked moves  32.4 | best so far
+  412,500 steps |  33.6 min | coverage  91.9% | fully mowed   9% | steps 193.6 | blocked moves  38.6 | best so far
+  425,000 steps |  34.7 min | coverage  88.9% | fully mowed   6% | steps 195.8 | blocked moves  40.9
+  437,500 steps |  35.8 min | coverage  90.0% | fully mowed  14% | steps 189.9 | blocked moves  28.7
+  450,000 steps |  37.0 min | coverage  90.7% | fully mowed  12% | steps 191.4 | blocked moves  36.2
+  462,500 steps |  38.1 min | coverage  86.0% | fully mowed  15% | steps 189.2 | blocked moves  42.4
+  475,000 steps |  39.2 min | coverage  91.4% | fully mowed  11% | steps 191.9 | blocked moves  34.4
+  487,500 steps |  40.3 min | coverage  87.6% | fully mowed  12% | steps 191.1 | blocked moves  43.7
+  500,000 steps |  41.4 min | coverage  91.2% | fully mowed  14% | steps 189.3 | blocked moves  27.4
+  512,500 steps |  42.5 min | coverage  90.7% | fully mowed  16% | steps 188.5 | blocked moves  35.7
+  525,000 steps |  43.6 min | coverage  91.8% | fully mowed  18% | steps 186.8 | blocked moves  30.6
+  537,500 steps |  44.7 min | coverage  89.5% | fully mowed  15% | steps 188.9 | blocked moves  34.1
+  550,000 steps |  45.8 min | coverage  88.9% | fully mowed  10% | steps 192.7 | blocked moves  46.6
+  562,500 steps |  46.9 min | coverage  88.9% | fully mowed  13% | steps 190.8 | blocked moves  49.7
+  575,000 steps |  48.0 min | coverage  88.2% | fully mowed  12% | steps 191.2 | blocked moves  50.0
+  587,500 steps |  49.1 min | coverage  88.2% | fully mowed  15% | steps 188.9 | blocked moves  51.0
+  600,000 steps |  50.2 min | coverage  88.2% | fully mowed  18% | steps 186.8 | blocked moves  41.0
+  612,500 steps |  51.3 min | coverage  90.4% | fully mowed  17% | steps 188.0 | blocked moves  42.9
+  625,000 steps |  52.3 min | coverage  89.7% | fully mowed  17% | steps 187.6 | blocked moves  43.9
+  637,500 steps |  53.4 min | coverage  91.7% | fully mowed  25% | steps 182.3 | blocked moves  37.7
+  650,000 steps |  54.5 min | coverage  89.1% | fully mowed  23% | steps 183.3 | blocked moves  43.3
+  662,500 steps |  55.6 min | coverage  89.4% | fully mowed  18% | steps 187.1 | blocked moves  54.6
+  675,000 steps |  56.7 min | coverage  90.2% | fully mowed  22% | steps 183.5 | blocked moves  41.9
+  687,500 steps |  57.9 min | coverage  89.3% | fully mowed  24% | steps 182.5 | blocked moves  46.8
+  700,000 steps |  59.1 min | coverage  92.3% | fully mowed  22% | steps 183.3 | blocked moves  32.4 | best so far
+  712,500 steps |  60.2 min | coverage  89.9% | fully mowed  17% | steps 187.3 | blocked moves  35.4
+  725,000 steps |  61.2 min | coverage  90.7% | fully mowed  24% | steps 182.5 | blocked moves  38.1
+  737,500 steps |  62.3 min | coverage  90.5% | fully mowed  27% | steps 179.4 | blocked moves  40.0
+  750,000 steps |  63.4 min | coverage  92.2% | fully mowed  21% | steps 184.0 | blocked moves  38.7
+  762,500 steps |  64.4 min | coverage  93.9% | fully mowed  22% | steps 183.1 | blocked moves  24.1 | best so far
+  775,000 steps |  65.5 min | coverage  89.8% | fully mowed  20% | steps 185.3 | blocked moves  36.6
+  787,500 steps |  66.6 min | coverage  91.3% | fully mowed  33% | steps 175.6 | blocked moves  36.6
+  800,000 steps |  67.6 min | coverage  92.8% | fully mowed  29% | steps 178.6 | blocked moves  39.2
+  812,500 steps |  68.7 min | coverage  90.7% | fully mowed  29% | steps 178.8 | blocked moves  37.2
+  825,000 steps |  69.9 min | coverage  93.3% | fully mowed  36% | steps 174.0 | blocked moves  29.4
+  837,500 steps |  71.0 min | coverage  91.3% | fully mowed  28% | steps 180.2 | blocked moves  39.4
+  850,000 steps |  72.0 min | coverage  91.5% | fully mowed  24% | steps 182.4 | blocked moves  47.2
+  862,500 steps |  73.1 min | coverage  91.4% | fully mowed  25% | steps 182.0 | blocked moves  43.6
+  875,000 steps |  74.2 min | coverage  89.8% | fully mowed  23% | steps 183.9 | blocked moves  41.0
+  887,500 steps |  75.3 min | coverage  90.0% | fully mowed  28% | steps 180.0 | blocked moves  46.2
+  900,000 steps |  76.3 min | coverage  88.4% | fully mowed  25% | steps 182.9 | blocked moves  43.4
+  912,500 steps |  77.4 min | coverage  87.5% | fully mowed  20% | steps 185.9 | blocked moves  48.3
+  925,000 steps |  78.5 min | coverage  89.2% | fully mowed  26% | steps 180.8 | blocked moves  39.4
+  937,500 steps |  79.5 min | coverage  86.1% | fully mowed  20% | steps 185.1 | blocked moves  60.6
+  950,000 steps |  80.6 min | coverage  88.8% | fully mowed  21% | steps 185.0 | blocked moves  53.0
+  962,500 steps |  81.6 min | coverage  91.2% | fully mowed  35% | steps 174.9 | blocked moves  43.8
+  975,000 steps |  82.7 min | coverage  90.2% | fully mowed  37% | steps 173.1 | blocked moves  40.6
+  987,500 steps |  83.8 min | coverage  91.7% | fully mowed  33% | steps 175.7 | blocked moves  40.5
+1,000,000 steps |  84.8 min | coverage  87.8% | fully mowed  26% | steps 181.7 | blocked moves  59.8
+
+Finished in 84.8 min: 5,354 training episodes on 100 different maps.
+Results on the 100 validation maps, which this run trained on:
+policy                      coverage  fully mowed   steps  blocked moves
+DQN (762,500 steps)            93.9%          22%   183.1           24.1
+DQN + 5% random actions        94.9%          34%   178.8           25.0
+Greedy baseline               100.0%         100%   112.7            0.0
+Random baseline                47.1%           0%   200.0           48.5
+
+Saved /home/linanzheng/rl_proj/CSC596-RL-proj/runs/dqn_cnn_new_cell_step_penalty_onval_1M_s2/best_model.zip
+Saved /home/linanzheng/rl_proj/CSC596-RL-proj/runs/dqn_cnn_new_cell_step_penalty_onval_1M_s2/learning_curve.png

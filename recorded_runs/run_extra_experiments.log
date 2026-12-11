@@ -1,0 +1,49 @@
+24 runs to train, 24 at a time
+started   dqn_cnn3_new_cell_step_penalty_maps100_s0
+started   dqn_cnn3_new_cell_step_penalty_maps100_s1
+started   dqn_cnn3_new_cell_step_penalty_maps100_s2
+started   dqn_cnn4_new_cell_step_penalty_maps100_s0
+started   dqn_cnn4_new_cell_step_penalty_maps100_s1
+started   dqn_cnn4_new_cell_step_penalty_maps100_s2
+started   dqn_cnn8_new_cell_step_penalty_maps100_s0
+started   dqn_cnn8_new_cell_step_penalty_maps100_s1
+started   dqn_cnn8_new_cell_step_penalty_maps100_s2
+started   dqn_cnn10_new_cell_step_penalty_maps100_s0
+started   dqn_cnn10_new_cell_step_penalty_maps100_s1
+started   dqn_cnn10_new_cell_step_penalty_maps100_s2
+started   dqn_cnn12_new_cell_step_penalty_maps100_s0
+started   dqn_cnn12_new_cell_step_penalty_maps100_s1
+started   dqn_cnn12_new_cell_step_penalty_maps100_s2
+started   dqn_cnn_new_cell_step_penalty_maps100_1M_s0
+started   dqn_cnn_new_cell_step_penalty_maps100_1M_s1
+started   dqn_cnn_new_cell_step_penalty_maps100_1M_s2
+started   dqn_cnn_new_cell_step_penalty_onval_1M_s0
+started   dqn_cnn_new_cell_step_penalty_onval_1M_s1
+started   dqn_cnn_new_cell_step_penalty_onval_1M_s2
+started   dqn_cnn_new_cell_step_penalty_onval_ft_1M_s0
+started   dqn_cnn_new_cell_step_penalty_onval_ft_1M_s1
+started   dqn_cnn_new_cell_step_penalty_onval_ft_1M_s2
+finished  dqn_cnn3_new_cell_step_penalty_maps100_s0 in 26 min: validation coverage 88.5%
+finished  dqn_cnn3_new_cell_step_penalty_maps100_s1 in 27 min: validation coverage 88.3%
+finished  dqn_cnn3_new_cell_step_penalty_maps100_s2 in 27 min: validation coverage 90.2%
+finished  dqn_cnn4_new_cell_step_penalty_maps100_s2 in 29 min: validation coverage 89.8%
+finished  dqn_cnn4_new_cell_step_penalty_maps100_s0 in 29 min: validation coverage 91.1%
+finished  dqn_cnn4_new_cell_step_penalty_maps100_s1 in 30 min: validation coverage 90.8%
+finished  dqn_cnn8_new_cell_step_penalty_maps100_s1 in 37 min: validation coverage 94.4%
+finished  dqn_cnn8_new_cell_step_penalty_maps100_s0 in 37 min: validation coverage 93.0%
+finished  dqn_cnn8_new_cell_step_penalty_maps100_s2 in 37 min: validation coverage 92.1%
+finished  dqn_cnn10_new_cell_step_penalty_maps100_s0 in 40 min: validation coverage 93.9%
+finished  dqn_cnn10_new_cell_step_penalty_maps100_s1 in 40 min: validation coverage 95.0%
+finished  dqn_cnn10_new_cell_step_penalty_maps100_s2 in 41 min: validation coverage 91.2%
+finished  dqn_cnn12_new_cell_step_penalty_maps100_s2 in 43 min: validation coverage 89.4%
+finished  dqn_cnn12_new_cell_step_penalty_maps100_s0 in 45 min: validation coverage 90.0%
+finished  dqn_cnn12_new_cell_step_penalty_maps100_s1 in 45 min: validation coverage 92.8%
+finished  dqn_cnn_new_cell_step_penalty_onval_ft_1M_s0 in 57 min: validation coverage 93.3%
+finished  dqn_cnn_new_cell_step_penalty_onval_ft_1M_s2 in 58 min: validation coverage 94.3%
+finished  dqn_cnn_new_cell_step_penalty_onval_ft_1M_s1 in 61 min: validation coverage 92.8%
+finished  dqn_cnn_new_cell_step_penalty_maps100_1M_s1 in 83 min: validation coverage 89.9%
+finished  dqn_cnn_new_cell_step_penalty_onval_1M_s1 in 84 min: validation coverage 92.2%
+finished  dqn_cnn_new_cell_step_penalty_onval_1M_s2 in 85 min: validation coverage 93.9%
+finished  dqn_cnn_new_cell_step_penalty_maps100_1M_s2 in 85 min: validation coverage 88.8%
+finished  dqn_cnn_new_cell_step_penalty_maps100_1M_s0 in 86 min: validation coverage 88.3%
+finished  dqn_cnn_new_cell_step_penalty_onval_1M_s0 in 87 min: validation coverage 93.7%
